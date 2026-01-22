@@ -1,0 +1,23 @@
+A requirements.txt file is a plain text file that lists all the external libraries (dependencies) and their specific versions required for your Python project. It ensures that your project is reproducible across different machines and environments. 
+    1. Generating a requirements.txt
+    Once you have installed the necessary packages in your virtual environment, you can automatically generate the file: 
+    Standard Method: Run the following command in your terminal:
+    bash
+    pip freeze > requirements.txt
+    Use code with caution.
+
+    This command captures all currently installed packages and their exact versions from the active environment and writes them into the file.
+    Cleaner Alternative (pipreqs): To include only the packages you have actually imported in your code (excluding unused sub-dependencies), use the pipreqs tool:
+    bash
+    pip install pipreqs
+    pipreqs .
+    Use code with caution.
+
+
+    2. Installing from requirements.txt
+    To set up a project on a new system or for a team member, use the -r (requirement) flag: 
+    bash
+    pip install -r requirements.txt
+    Use code with caution.
+
+    This installs every package listed in the file at the specified versions.

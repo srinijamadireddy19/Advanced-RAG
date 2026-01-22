@@ -1,0 +1,8 @@
+ 
+    3. Best Practices (2025)
+    Pin Versions: Use == (e.g., pandas==2.2.0) to lock exact versions and prevent code from breaking due to unexpected updates.
+    Isolate Environments: Always activate your virtual environment before running pip freeze to avoid including global system packages.
+    Update Regularly: Re-run the freeze command whenever you install or update a new library to keep the file accurate.
+    Use Comments: You can add comments using # to explain why a specific version or package is needed.
+    Separate Environments: For large projects, consider using a separate requirements-dev.txt for development-only tools like testing frameworks or linters.
+    Modern Alternatives: For more complex dependency management in 2025, tools like uv or Poetry are recommended as they manage "lock files" more securely than standard text files.
